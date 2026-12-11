@@ -145,4 +145,108 @@ The quality engine automatically:
 # Technology Stack
 
 - PostgreSQL
+- PostGIS
+- PL/pgSQL
+- pgAdmin 4
+- QGIS 3
+
+---
+
+# Skills Demonstrated
+
+### Spatial Database Engineering
+- PostgreSQL database design
+- PostGIS spatial data modeling
+- Spatial indexing using GIST and B-Tree indexes
+- Query optimization and execution analysis
+
+### Advanced SQL & PL/pgSQL
+- Stored procedures and reusable spatial functions
+- Common Table Expressions (CTEs)
+- Window functions (`RANK()`, `SUM() OVER`)
+- Spatial views and aggregation workflows
+
+### Spatial Analytics & GIS
+- Coordinate Reference System (CRS) transformations
+- Geometry validation and repair
+- Spatial intersection and clipping
+- Area-based habitat analysis
+- Spatial benchmarking and ranking
+
+### Geospatial ETL Development
+- Automated extraction, transformation, and loading (ETL)
+- Data standardization to EPSG:25833
+- Large-scale spatial data processing
+- Automated habitat stratification workflows
+
+### Regulatory QA/QC Automation
+- Minimum mapping area (Minsteareal) validation
+- Boundary-clipping detection
+- Habitat quality scoring
+- Rule-based environmental compliance checks
+
+### Environmental & Marine GIS Analytics
+- NiN 3.0 habitat mapping
+- Marine ecosystem suitability assessment
+- Survey planning and sampling design
+- Biodiversity and condition score aggregation
+
+---
+
+# Performance Highlights
+
+- Processed **633,786** nationwide bathymetry polygons
+- Indexed **357** Norwegian municipalities
+- Completed municipality-level clipping and habitat stratification in **1.25 seconds**
+- Generated **667** habitat polygons covering **16.05 km²** in Bokn Municipality
+- Automated geometry validation and repair of raw Geonorge datasets
+- Enabled sub-second spatial filtering through optimized GIST indexes
+- Automated habitat classification, regional benchmarking, and QA/QC workflows entirely within PostGIS
+
+---
+
+# Data Sources
+
+### Kartverket / Geonorge
+
+- `Dybdeareal_Helelandet`
+- `Kommune_Norge`
+
+### Regulatory Framework
+
+**Miljødirektoratet Veileder M-3130**
+*Kartlegging av marine naturtyper etter NiN 3.0*
+
+---
+
+# Repository Structure
+
+```text
+├── 01_schema_and_indexes.sql
+├── 02_nin3_clip_function.sql
+├── 03_rogaland_benchmark.sql
+├── 04_nin3_quality_engine.sql
+├── images/
+│   ├── bokn_depth_stratification.png
+│   └── quality_engine_results.png
+└── README.md
+```
+
+---
+
+# Future Enhancements
+
+- Integration with ROV and field-survey observations
+- Automated generation of survey grids and waypoint exports
+- County-wide habitat suitability dashboards
+- Power BI integration for monitoring habitat inventory statistics
+- Support for additional NiN 3.0 marine ecosystem categories
+
+---
+
+# Author
+
+Developed as a spatial data engineering and GIS automation project demonstrating the use of **PostgreSQL**, **PostGIS**, **advanced SQL**, and **environmental analytics** to solve real-world marine habitat mapping and regulatory compliance challenges.
+
+
 
