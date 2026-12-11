@@ -222,13 +222,11 @@ The quality engine automatically:
 # Repository Structure
 
 ```text
-├── 01_schema_and_indexes.sql
-├── 02_nin3_clip_function.sql
-├── 03_rogaland_benchmark.sql
-├── 04_nin3_quality_engine.sql
+nin3-marine-postgis-pipeline
+│
 ├── images/
-│   ├── bokn_depth_stratification.png
-│   └── quality_engine_results.png
+├── screenshots/
+├── sql/
 └── README.md
 ```
 
