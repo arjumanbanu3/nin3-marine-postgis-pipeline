@@ -1,3 +1,4 @@
+
 Automated NiN 3.0 Marine Habitat ETL & Quality Scoring Engine (PostGIS / SQL)
 
 An end-to-end PostgreSQL / PostGIS spatial data engineering pipeline built to automate pre-fieldwork suitability stratification, regional benchmarking, and regulatory QA/QC for marine ecosystem mapping in Norway (Miljødirektoratet Veileder M-3130 | NiN 3.0).
@@ -21,7 +22,7 @@ Script	Core SQL & PostGIS Capabilities	Functional Purpose
 	Spatial Views, ST_Boundary, ST_GeneratePoints, ST_Contains, Relational Matrix Logic	Enforces Minsteareal thresholds (500 m² / 2500 m²), flags boundary-clipped polygons, and aggregates point-level Tilstand (MIN) and Naturmangfold (MAX) scores into final Lokalitetskvalitet.
 
 
-Key Analytical Results (Bokn Kommune & Rogaland County)
+Key Analytical Results & Visual Outputs
 
 
 1. Bokn Kommune (1145) Depth Stratification (0–30 m)
@@ -32,8 +33,9 @@ Key Analytical Results (Bokn Kommune & Rogaland County)
 • Dyp sublitoral (15 – 30 m): 134 polygons | 8.299 km² (Target: NT-16 Stortareskog, NT-21 Ruglbunn)
 • (Note: Geonorge Dybdeareal starts at 0.5 m below chart datum; intertidal 0–0.5 m zones reside in the separate Tørrfall dataset.)
 
-
 <img width="1979" height="1398" alt="image" src="https://github.com/user-attachments/assets/fb69d08b-1292-4c9a-92ae-f81aad2c2768" />
+
+
 
 2. Rogaland County Regional Benchmark (Top 5 + Bokn)
 
@@ -58,22 +60,19 @@ Rank	Kommune	Shallow Area (0–30 m)	Share of Rogaland	Min. Survey Points (10/km
 • Boundary-Clipped Polygons Detected: Automatically flagged 16 polygons (2.841 km²) intersecting the municipal border with "Lokaliteten er kuttet av prosjektgrensen".
 • Quality Distribution: 41 polygons classified as Høy kvalitet (3.316 km²), 581 as Moderat kvalitet (1.745 km²), and 45 as Lav kvalitet (11.988 km²). (Note: Point-level condition and biodiversity scores are synthetically generated in Script 04 to demonstrate spatial join aggregation and matrix scoring rules.)
 
-Visual Outputs
-
-
-Clipped 0–30 m NiN 3.0 Depth Zones (Bokn Kommune)
-
-
-Automated Fieldwork Stations & Quality Scoring (QGIS Zoom-in)
-
-
-Rogaland County SQL Window-Function Benchmark
-
 <img width="1982" height="1394" alt="image" src="https://github.com/user-attachments/assets/0c4593c7-acf9-45e1-9db4-17cef46973a2" />
 
 
+ 
 Data Sources & Tools
-
 • Data: Kartverket / Geonorge (Dybdeareal_Helelandet, Kommune_Norge)
 • Standards: Miljødirektoratet Veileder M-3130 (Kartlegging av marine naturtyper etter NiN 3.0)
 • Stack: PostgreSQL 19, PostGIS, pgAdmin 4, QGIS 3
+
+
+
+
+
+
+
+
